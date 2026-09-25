@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cn.xn--7sucloud-le7n539j.com/sitemap.xml
